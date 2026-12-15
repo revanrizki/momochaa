@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MomoChaa</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Momo<span>Chaa</span>.</a>
+
+      <div class="navbar-nav">
+        <a href="#menu">Menu</a>
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!-- Search Form / Kotak Pencarian -->
+      <div class="search-form">
+        <input
+          type="search"
+          id="search-box"
+          placeholder="Cari menu favoritmu..."
+        />
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- Hero Section start -->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Spit the <span>Happiness</span></h1>
+        <p>Haus? Jangan dipendam, Momocha aja!</p>
+        <a href="#menu" class="cta">Beli Sekarang</a>
+      </main>
+    </section>
+    <!-- Hero Section end -->
+
+    <!-- Menu Section start -->
+    <section id="menu" class="menu">
+      <h2><span>Menu</span> Kami</h2>
+      <p>
+        Pilihan minuman menyegarkan dari MomoChaa yang siap menghilangkan haus
+        dan menemani harimu!
+      </p>
+
+      <div class="row" id="menu-container">
+        <!-- Menu 1: Mango YoguTea -->
+        <div class="menu-card">
+          <img
+            src="img/mango-yogutea.JPEG"
+            alt="Mango YoguTea"
+            class="menu-card-img-real"
+          />
+          <h3 class="menu-card-title">Mango YoguTea</h3>
+          <p class="menu-card-price">IDR 18K</p>
+          <a
+            href="https://wa.me/628123456789?text=Halo%20MomoChaa,%20saya%20mau%20pesan%20*Mango%20YoguTea*%20(IDR%2018K)"
+            target="_blank"
+            class="btn-beli"
+            >Beli Sekarang</a
+          >
+        </div>
+
+        <!-- Menu 2: Mango Blue Bliss -->
+        <div class="menu-card">
+          <img
+            src="img/mango-blue-bliss.JPEG"
+            alt="Mango Blue Bliss"
+            class="menu-card-img-real"
+          />
+          <h3 class="menu-card-title">Mango Blue Bliss</h3>
+          <p class="menu-card-price">IDR 20K</p>
+          <a
+            href="https://wa.me/628123456789?text=Halo%20MomoChaa,%20saya%20mau%20pesan%20*Mango%20Blue%20Bliss*%20(IDR%2020K)"
+            target="_blank"
+            class="btn-beli"
+            >Beli Sekarang</a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- Menu Section end -->
+
+    <!-- About Section start (Sekarang di posisi paling bawah) -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Kami</h2>
+
+      <div class="row">
+        <div class="about-img">
+          <img src="img/header-bg.jpeg" alt="Tentang MomoChaa" />
+        </div>
+        <div class="content">
+          <h3>Kenapa Memilih Minuman MomoChaa?</h3>
+          <p>
+            MomoChaa hadir sebagai solusi pelepas dahaga dengan racikan istimewa
+            yang memadukan kesegaran buah mangga asli, kelembutan yogurt
+            pilihan, dan keharuman teh berkualitas tinggi. Kami berkomitmen
+            menyajikan kebahagiaan di setiap tegukan.
+          </p>
+          <p>
+            Dengan kualitas rasa yang konsisten dan harga yang terjangkau,
+            MomoChaa siap menemani hari-hari santai maupun produktifmu. Haus?
+            Jangan dipendam, Momocha aja!
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section end -->
+
+    <!-- Feather Icons Script -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- My Javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>
